@@ -1,5 +1,5 @@
 # Hospital Patient Admission, Wait Time & Patients Satisfaction Analysis Dashboard
-A dynamic and interactive Microsoft Excel dashboard built using SQL and Power BI to analyze pizza sales performance, identify business trends, and generate actionable insights for data-driven decision making.
+A dynamic and interactive Microsoft Excel dashboard built to analyze patient experience and satisfaction, identify operational bottleneck, and generate actionable insights for data-driven decision making.
 
 ## Business Problem
 Hospital receive patients across different demographics and department management need to understand.
