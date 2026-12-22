@@ -60,6 +60,7 @@ The dataset used in this project was sourced from a publicly available YouTube t
 - Hospital management should investigate the reasons behind longer waiting times, improve appointment scheduling and patient flow, communicate expected waiting times to patients, and review accessibility and patient support services for the 60–79 age group.
 - Hospital management should investigate the reasons behind Renal's low patient satisfaction score (4.6) despite having the shortest waiting time (34.7 minutes) and highest admission rate . They should identify areas for improvement in patient experience and implement service improvements to increase patient satisfaction across departments, particularly in Renal and Neurology.
 
+## Screenshots
 
 ## Business Impact
 
