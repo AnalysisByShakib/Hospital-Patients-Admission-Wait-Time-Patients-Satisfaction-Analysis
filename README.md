@@ -12,7 +12,7 @@ Hospital receive patients across different demographics and department managemen
 - Where are operational bottleneck occuring?
 The management wants to convert these records into actionable information.  
 
-## Project Purpose
+## Project Objective
 The purpose of this project is to analyze hospital patient admission pattern, department referal, waiting time and patient satisfaction in order to identify operational bottleneck understand patient experience and provide data driven insight for improving hospital efficiency and service quality. 
 
 ## 🛠️ Teck Stack
@@ -24,12 +24,11 @@ The purpose of this project is to analyze hospital patient admission pattern, de
 - 🎯 KPIs & Interactive Dashboard
 
 ## Data Source 
-The Hospital emergency room data csv dataset used in the dashboard contain these columns:
+The Hospital emergency room data csv dataset used in the dashboard contains 9216 rows and 12 columns these columns are:
 
-- orders (order_id, order_date, order_time)
-- products (product_id, product_name, product_category, product-size, product_quantity, product_ingredients, total_price, unit_price)
-  
-The dataset used in this project was sourced from a publicly available YouTube tutorial and is used for educational and portfolio purposes. It contains pizza order and sales-related information, which was analyzed using SQL and Power BI to identify sales trends, evaluate product performance, and generate key business insights.
+Patient Id, Patient Admission Date,	Patient First Inital,	Patient Last Name,	Patient Gender,	Patient Age,	Patient Race,	Department Referral,	Patient Admission Flag,	Patient Satisfaction Score,	Patient Waittime,	Patient Admission Flag
+
+The dataset used in this project was sourced from a publicly available YouTube tutorial and is used for educational and portfolio purposes. It contains  Hospital emergency room information, which was analyzed using Microsoft Excel to identify patient experience and satisfaction, and generate key business insights.
 
 
 ## Key Features & Insights
