@@ -54,7 +54,7 @@ The dataset used in this project was sourced from a publicly available YouTube t
 - Renal has the highest admission rate at 53.5% while general practice has the lowest at 48.2%
 - Gastroenterology has the highest satisfaction score at 5.8 while renal has the lowest at 4.6 and neurology has 5.3 highlighting an opportunity to investigate differences in patients satisfaction.
 
-# hospital Decision 
+# Hospital Decision 
 
 
 ## Business Impact
