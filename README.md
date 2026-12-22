@@ -28,7 +28,7 @@ The Hospital emergency room data csv dataset used in the dashboard contains 9216
 
 Patient Id, Patient Admission Date,	Patient First Inital,	Patient Last Name,	Patient Gender,	Patient Age,	Patient Race,	Department Referral,	Patient Admission Flag,	Patient Satisfaction Score,	Patient Waittime,	Patient Admission Flag
 
-The dataset used in this project was sourced from a publicly available YouTube tutorial and is used for educational and portfolio purposes. It contains  Hospital emergency room information, which was analyzed using Microsoft Excel to identify patient experience and satisfaction, and generate key business insights.
+The dataset used in this project was sourced from a publicly available YouTube tutorial and is used for educational and portfolio purposes. It contains  Hospital emergency room information, which was analyzed using Microsoft Excel to identify patient experience and satisfaction, generate key business insights.
 
 
 ## Key Features & Insights
