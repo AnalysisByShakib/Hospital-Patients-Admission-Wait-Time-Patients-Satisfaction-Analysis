@@ -32,6 +32,17 @@ The dataset used in this project was sourced from a publicly available YouTube t
 
 
 ## Key Features & Insights
+📌  KPIs
+- The dashboard Hospital patient tracks important KPIs such as:
+- Total Patient = 9216
+- Admitted Patient = 4612
+- Admission Rate = 50%
+- Average Wait time = 35.3 min
+- Average Satisfaction Score = 5 (out of 10)
+
+🔍 Key Insights
+- The hospital handled 9216 patients of 4612 were admitted resulting in a display admission rate of 50%  this indicates the patient admission represents a substancial part of the hospital workload.
+- 
 
 
 
