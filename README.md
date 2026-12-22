@@ -61,6 +61,7 @@ The dataset used in this project was sourced from a publicly available YouTube t
 - Hospital management should investigate the reasons behind Renal's low patient satisfaction score (4.6) despite having the shortest waiting time (34.7 minutes) and highest admission rate . They should identify areas for improvement in patient experience and implement service improvements to increase patient satisfaction across departments, particularly in Renal and Neurology.
 
 ## Screenshots
+https://github.com/AnalysisByShakib/Hospital-Patients-Admission-Wait-Time-Patients-Satisfaction-Analysis/commit/911a1b03ece07123ca0a3a7170ddf63d06efdd98
 
 ## Business Impact
 
