@@ -32,11 +32,7 @@ The dataset used in this project was sourced from a publicly available YouTube t
 
 
 ## Key Features & Insights
-- 🗄️ SQL Server — Data querying, aggregation, and analysis
-- 📊 Power BI — Interactive dashboard and data visualization
-- 🧮 DAX — KPI calculations and analytical measures
-- 🔄 Power Query — Data cleaning and transformation
-- 📈 Data Visualization & Business Intelligence
+
 
 
 ## Business Impact
