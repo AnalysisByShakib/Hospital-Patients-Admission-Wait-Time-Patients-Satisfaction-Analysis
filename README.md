@@ -51,7 +51,10 @@ The dataset used in this project was sourced from a publicly available YouTube t
 - The 60-79 age group has the lowest satisfaction score of 4.8, age group 0-59 have satisfaction score 5.0 to 5.1.
 # Dashboard 2
 - Renal has the lowest waiting time 34.7 min , Neurology has the highest average waiting time at 36.8 ,followed by Physiotherapy at 36.6.
-- 
+- Renal has the highest admission rate at 53.5% while general practice has the lowest at 48.2%
+- Gastroenterology has the highest satisfaction score at 5.8 while renal has the lowest at 4.6 and neurology has 5.3 highlighting an opportunity to investigate differences in patients satisfaction.
+
+# hospital Decision 
 
 
 ## Business Impact
