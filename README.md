@@ -41,9 +41,18 @@ The dataset used in this project was sourced from a publicly available YouTube t
 - Average Satisfaction Score = 5 (out of 10)
 
 🔍 Key Insights
+# Dashboard 1
 - The hospital handled 9216 patients of 4612 were admitted resulting in a display admission rate of 50%  this indicates the patient admission represents a substancial part of the hospital workload.
 - 
 
+- The admission rise from 431 in february to 988 in april then the admission reach value of 1024 in august before declining to 464 in november.
+- General practice account for 1840 patients while orthopedic accounts for 995 however the largest category is None, with 5400 patients and renal 86 only.
+- Patients in the 0-15 min waiting time group have the highest satisfaction score of 5.3 , patients waiting time 16-30 min and 31-45 min have lower displayed score of 4.9 however 40-60 min group has a score of 5.0 slightly higher than the two middle group. therefor the relationship is not perfectly linear but shorter wait time associate with the higher patient satisfaction.
+- The 60-79 age group has the lowest satisfaction score of 4.8, age group 0-59 have satisfaction score 5.0 to 5.1.
+# Dashboard 2
+- Renal has the lowest waiting time 34.7 min , Neurology has the highest average waiting time at 36.8 ,followed by Physiotherapy at 36.6.
+- 
 
 
 ## Business Impact
+
