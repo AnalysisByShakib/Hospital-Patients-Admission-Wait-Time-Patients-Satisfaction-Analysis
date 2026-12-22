@@ -13,7 +13,7 @@ Hospital receive patients across different demographics and department managemen
 The management wants to convert these records into actionable information.  
 
 ## Project Objective
-The purpose of this project is to analyze hospital patient admission pattern, department referal, waiting time and patient satisfaction in order to identify operational bottleneck understand patient experience and provide data driven insight for improving hospital efficiency and service quality. 
+The purpose of this project is to analyze hospital patient admission pattern, department referral, waiting time and patient satisfaction in order to identify operational bottleneck understand patient experience and provide data driven insight for improving hospital efficiency and service quality. 
 
 ## 🛠️ Teck Stack
 - 📊 Microsoft Excel — Data Analysis & Dashboard Creation
@@ -64,4 +64,4 @@ The dataset used in this project was sourced from a publicly available YouTube t
 https://github.com/AnalysisByShakib/Hospital-Patients-Admission-Wait-Time-Patients-Satisfaction-Analysis/commit/911a1b03ece07123ca0a3a7170ddf63d06efdd98
 
 ## Business Impact
-
+- The Hospital management can use these insights and recommendations to monitor patient volume, admission performance, waiting time, department referral pattern and patient satisfaction across age groups and departments.
